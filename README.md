@@ -54,13 +54,13 @@
 
 <h3 align="left"> Connect with Me:</h3>
 <p align="left">
-  <a href="https://www.linkedin.com/in/abdallah-emam-abb76a23a/" target="_blank">
+  <a href="[https://www.linkedin.com/in/abdallah-emam-abb76a23a/](https://www.linkedin.com/in/nourhan-mahmoud-4345692b6?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/AbdullahM0hammed" target="_blank">
+  <a href="https://github.com/NourhanCS" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="mailto:abdullah.mohammed.mahmoud.emam@gmail.com" target="_blank">
+  <a href="mailto:norhanmohmoud.2004@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-BC436B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
